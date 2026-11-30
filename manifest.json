@@ -7,7 +7,7 @@
   "scope": "/sense-app-demo/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#FDFBF9",
+  "background_color": "#F0EEED",
   "theme_color": "#208237",
   "icons": [
     {
